@@ -1,0 +1,65 @@
+body{
+  font-family: Arial, sans-serif;
+  background:#0d1117;
+  color:#e6edf3;
+  margin:0;
+  padding:20px;
+}
+.container{
+  display:flex;
+  gap:20px;
+  max-width:1100px;
+  margin:0 auto;
+}
+.left{
+  flex:2;
+}
+.right{
+  flex:1;
+  background:#0f1720;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #22272b;
+}
+.add-box, .list-box{
+  background:#161b22;
+  padding:12px;
+  border-radius:8px;
+  margin-bottom:12px;
+  border:1px solid #22272b;
+}
+input, textarea{
+  width:100%;
+  padding:8px;
+  margin:6px 0;
+  border-radius:4px;
+  background:#0d1117;
+  color:#e6edf3;
+  border:1px solid #30363d;
+}
+button{
+  background:#238636;
+  color:white;
+  padding:8px 12px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+.example{
+  border-bottom:1px solid #22272b;
+  padding:8px 0;
+}
+.example p{ margin:4px 0; }
+.btns { display:flex; gap:6px; margin-top:6px; }
+.small-btn{
+  padding:6px 8px;
+  border-radius:5px;
+  background:#2e3440;
+  color:#c9d1d9;
+  border:none;
+  cursor:pointer;
+}
+.small-btn.correct{ background:#116530; color:white; }
+.small-btn.partial{ background:#805900; color:white; }
+.small-btn.wrong{ background:#7a1212; color:white; }
+.legend { margin-top:12px; color:#c9d1d9; }
